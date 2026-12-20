@@ -1,31 +1,29 @@
-# Чат (Slack)
+# Hexlet Chat
 
 [![hexlet-check](https://github.com/funcold/react-urfu-project-12/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/funcold/react-urfu-project-12/actions)
+[![CI](https://github.com/funcold/react-urfu-project-12/actions/workflows/ci.yml/badge.svg)](https://github.com/funcold/react-urfu-project-12/actions/workflows/ci.yml)
 
-Напишите real-time приложение на React, используя AJAX, REST, websockets, React (с хуками) + Zustand + TanStack Query + @mantine/form
+Чат на React с регистрацией, каналами и обменом сообщениями через Socket.IO. Сервер хранит данные в памяти до перезапуска.
 
-Учебный проект Хекслета: https://ru.hexlet.io/
-Как это должно работать: https://files.hexlet.app/a/ose685
+## Запуск
 
-
-## Стек
-
-- JavaScript
-
-## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
+Для сборки подойдёт Node.js 24.
 
 ```bash
-git clone https://github.com/funcold/react-urfu-project-12.git
-cd react-urfu-project-12
+make install
+make build
+make start
 ```
 
-## Использование
+Откройте [чат](http://localhost:5001). Для входа используйте логин и пароль `admin` или зарегистрируйтесь.
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+## Разработка
 
----
+При работающем сервере запустите `npm run dev` в отдельном терминале. Команда `make lint` проверяет код.
+
+## Развёртывание
+
+Для Render укажите команду сборки `make install && make build` и команду запуска `make start`. Чтобы включить отправку ошибок в Sentry, задайте `VITE_SENTRY_DSN` перед сборкой.
 
 <details>
 <summary>Автоматические тесты Хекслета</summary>
